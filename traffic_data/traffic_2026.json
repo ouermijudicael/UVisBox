@@ -3674,172 +3674,184 @@
     },
     "2026-12-13": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 8,
         "uniques": 4
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 14,
         "uniques": 2
       }
     },
     "2026-12-14": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 14,
         "uniques": 9
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-15": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 4,
         "uniques": 2
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-16": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 3,
         "uniques": 2
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-17": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 12,
         "uniques": 7
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-18": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 5,
         "uniques": 3
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-19": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 14,
         "uniques": 8
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-20": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 2,
         "uniques": 1
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-21": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 3,
         "uniques": 2
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-22": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 2,
         "uniques": 1
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-23": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 12,
         "uniques": 7
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 2,
         "uniques": 2
       }
     },
     "2026-12-24": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 7,
         "uniques": 5
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
     },
     "2026-12-25": {
       "clones": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 2,
         "uniques": 1
       },
       "views": {
-        "collected_at": "2026-12-27T00:14:53.730800+00:00",
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
         "count": 0,
         "uniques": 0
       }
+    },
+    "2026-12-26": {
+      "clones": {
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
+        "count": 3,
+        "uniques": 2
+      },
+      "views": {
+        "collected_at": "2026-12-28T00:15:43.569842+00:00",
+        "count": 1,
+        "uniques": 1
+      }
     }
   },
-  "last_updated": "2026-12-27T00:14:53.730800+00:00",
+  "last_updated": "2026-12-28T00:15:43.569842+00:00",
   "latest_windows": {
     "clones": {
-      "collected_at": "2026-12-27T00:14:53.730800+00:00",
+      "collected_at": "2026-12-28T00:15:43.569842+00:00",
       "data": {
-        "count": 90,
+        "count": 91,
         "uniques": 38
       }
     },
     "popular_paths": {
-      "collected_at": "2026-12-27T00:14:53.730800+00:00",
+      "collected_at": "2026-12-28T00:15:43.569842+00:00",
       "data": [
         {
           "count": 4,
@@ -3876,11 +3888,17 @@
           "path": "/ouermijudicael/UVisBox/actions/runs/49045006723",
           "title": "/actions/runs/49045006723",
           "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/ouermijudicael/UVisBox/issues/3",
+          "title": "/issues/3",
+          "uniques": 1
         }
       ]
     },
     "referrers": {
-      "collected_at": "2026-12-27T00:14:53.730800+00:00",
+      "collected_at": "2026-12-28T00:15:43.569842+00:00",
       "data": [
         {
           "count": 1,
@@ -3890,18 +3908,18 @@
       ]
     },
     "views": {
-      "collected_at": "2026-12-27T00:14:53.730800+00:00",
+      "collected_at": "2026-12-28T00:15:43.569842+00:00",
       "data": {
-        "count": 16,
-        "uniques": 4
+        "count": 17,
+        "uniques": 5
       }
     }
   },
   "repository": "ouermijudicael/UVisBox",
   "schema_version": 1,
   "totals": {
-    "clones": 2898,
-    "views": 482
+    "clones": 2901,
+    "views": 483
   },
   "year": 2026
 }
