@@ -1,0 +1,54 @@
+{
+  "days": {},
+  "last_updated": "2027-01-01T00:16:04.917206+00:00",
+  "latest_windows": {
+    "clones": {
+      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "data": {
+        "count": 97,
+        "uniques": 32
+      }
+    },
+    "popular_paths": {
+      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "data": [
+        {
+          "count": 2,
+          "path": "/ouermijudicael/UVisBox",
+          "title": "Overview",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "path": "/ouermijudicael/UVisBox/blob/main/banddepthname.md",
+          "title": "/blob/main/banddepthname.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/ouermijudicael/UVisBox/issues/3",
+          "title": "/issues/3",
+          "uniques": 1
+        }
+      ]
+    },
+    "referrers": {
+      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "data": []
+    },
+    "views": {
+      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "data": {
+        "count": 4,
+        "uniques": 4
+      }
+    }
+  },
+  "repository": "ouermijudicael/UVisBox",
+  "schema_version": 1,
+  "totals": {
+    "clones": 0,
+    "views": 0
+  },
+  "year": 2027
+}
