@@ -1,16 +1,16 @@
 {
   "days": {},
-  "last_updated": "2027-01-01T00:16:04.917206+00:00",
+  "last_updated": "2027-01-02T00:12:58.403796+00:00",
   "latest_windows": {
     "clones": {
-      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "collected_at": "2027-01-02T00:12:58.403796+00:00",
       "data": {
-        "count": 97,
-        "uniques": 32
+        "count": 87,
+        "uniques": 27
       }
     },
     "popular_paths": {
-      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "collected_at": "2027-01-02T00:12:58.403796+00:00",
       "data": [
         {
           "count": 2,
@@ -33,11 +33,11 @@
       ]
     },
     "referrers": {
-      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "collected_at": "2027-01-02T00:12:58.403796+00:00",
       "data": []
     },
     "views": {
-      "collected_at": "2027-01-01T00:16:04.917206+00:00",
+      "collected_at": "2027-01-02T00:12:58.403796+00:00",
       "data": {
         "count": 4,
         "uniques": 4
